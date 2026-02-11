@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clr-landscape"
+version = "1.0.0"
+description = "Coffee Leaf Rust (CLR) landscape simulation"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib",
+    "nlmpy>=1.1",
+    "numba",
+    "numpy",
+    "pandas",
+    "scipy",
+    "seaborn",
+]
+
+[project.scripts]
+clr-landscape = "clr_landscape.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,15 @@
+name: clr-landscape
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - matplotlib
+  - numba
+  - scipy
+  - seaborn
+  - pip
+  - pip:
+    - nlmpy>=1.1
